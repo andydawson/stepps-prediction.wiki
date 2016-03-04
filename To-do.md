@@ -1,4 +1,3 @@
-* Clean up plotting code.
-* Compare composition estimates using the Briar score?
-* Plot predictions through time for key taxa at several locations for each model.
-* Try running with 0.01 nugget.
+* Tamarack Creek sites - set Tamarack proportions to 0.
+* Distance maps - distance between pairs of composition vectors?
+* Check PBL pine to oak shift.
